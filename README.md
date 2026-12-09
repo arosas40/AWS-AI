@@ -53,7 +53,7 @@ Table of Contents
 - AWS Pricing Models and Cost Optimization
 - Core AWS Services for AI and ML Workloads
 
-- ![Uploading image.png…]()
+- <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/03267f82-5d13-4041-842f-ccce0787fcc6" />
 
 3. Artificial Intelligence and Machine Learning Fundamentals
 - What Is Artificial Intelligence (AI)?
@@ -104,6 +104,9 @@ Model Performance and Evaluation
 - Evaluation Metrics for Large Language Models
 - Business Metrics for AI Solutions
 - Techniques for Preventing Overfitting
+
+- <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/f31d8049-23af-48b4-ba64-6689ed5dcc70" />
+
 4. Generative AI and Amazon Bedrock
 Generative AI Fundamentals
 - Introduction to Generative AI
@@ -139,6 +142,10 @@ Amazon Bedrock
 - Amazon Bedrock Model Distillation
 - Amazon Bedrock Security and Data Privacy
 - Amazon Bedrock Pricing and Cost Optimization
+
+- ![Uploading image.png…]()
+  
+
 5. Prompt Engineering and Optimization
 - What Is Prompt Engineering?
 - Anatomy of an Effective Prompt
