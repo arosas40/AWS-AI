@@ -52,8 +52,8 @@ Table of Contents
 - AWS Shared Responsibility Model
 - AWS Pricing Models and Cost Optimization
 - Core AWS Services for AI and ML Workloads
-
-- <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/03267f82-5d13-4041-842f-ccce0787fcc6" />
+  
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/1ec80dd0-27e6-4175-b819-a08380c58fba" />
 
 3. Artificial Intelligence and Machine Learning Fundamentals
 - What Is Artificial Intelligence (AI)?
@@ -81,7 +81,7 @@ Table of Contents
 - Model Training and Inference
 - Batch, Real-Time, Asynchronous, and Serverless Inference
 - The Machine Learning Development Lifecycle
-Model Performance and Evaluation
+  Model Performance and Evaluation
 - Model Fit and Generalization
 - Underfitting and Overfitting
 - Bias-Variance Trade-Off
@@ -105,7 +105,7 @@ Model Performance and Evaluation
 - Business Metrics for AI Solutions
 - Techniques for Preventing Overfitting
 
-- <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/f31d8049-23af-48b4-ba64-6689ed5dcc70" />
+- <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/03267f82-5d13-4041-842f-ccce0787fcc6" />
 
 4. Generative AI and Amazon Bedrock
 Generative AI Fundamentals
@@ -143,8 +143,7 @@ Amazon Bedrock
 - Amazon Bedrock Security and Data Privacy
 - Amazon Bedrock Pricing and Cost Optimization
 
-- ![Uploading image.png…]()
-  
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/999d404f-ee7a-4a8e-b4fc-fe49fa935d91" />
 
 5. Prompt Engineering and Optimization
 - What Is Prompt Engineering?
