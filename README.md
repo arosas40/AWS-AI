@@ -10,6 +10,7 @@ Whether you are preparing for your first AWS certification, strengthening your c
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/63f7d528-e087-45d7-8689-e7ca10a4ba83" />
 
+
 The material covers key certification topics, AWS AI services, machine learning workflows, foundation models, responsible AI practices, security, compliance, and governance.
 
 What you'll find in this guide:
@@ -26,8 +27,9 @@ Get the AWS AI Practitioner Study Notes PDF
 Get access to the complete digital study guide for convenient learning, offline revision, and exam preparation.
 - Sample PDF: Preview selected sections of the study material.
 - Buy Study Notes PDF: Access the complete downloadable study guide.
-Website: Notezio – AWS Certified AI Practitioner Study Notes
+
 Table of Contents
+
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/8a06ae6b-1249-4999-96d3-b2c7b5fa93c0" />
 
@@ -38,6 +40,7 @@ Table of Contents
 - Exam domains and their respective weightings
 - Recommended preparation strategy
 - AWS certification resources and learning paths
+- 
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/69728d6c-75ea-4d7d-830b-726a5ad24867" />
 
@@ -52,6 +55,7 @@ Table of Contents
 - AWS Shared Responsibility Model
 - AWS Pricing Models and Cost Optimization
 - Core AWS Services for AI and ML Workloads
+
   
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/1ec80dd0-27e6-4175-b819-a08380c58fba" />
 
@@ -104,6 +108,7 @@ Table of Contents
 - Evaluation Metrics for Large Language Models
 - Business Metrics for AI Solutions
 - Techniques for Preventing Overfitting
+- 
 
 - <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/03267f82-5d13-4041-842f-ccce0787fcc6" />
 
@@ -142,6 +147,7 @@ Amazon Bedrock
 - Amazon Bedrock Model Distillation
 - Amazon Bedrock Security and Data Privacy
 - Amazon Bedrock Pricing and Cost Optimization
+
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/999d404f-ee7a-4a8e-b4fc-fe49fa935d91" />
 
